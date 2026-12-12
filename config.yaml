@@ -1,0 +1,12 @@
+dataset: All_Beauty
+
+raw_dir: data/raw
+processed_dir: data/processed
+
+min_user_events: 5
+min_item_events: 5
+
+max_missing_share: 0.9
+
+val_quantile: 0.8
+test_quantile: 0.9
